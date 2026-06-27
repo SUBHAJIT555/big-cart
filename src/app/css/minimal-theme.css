@@ -1,0 +1,28 @@
+/* ── Big Cart dark theme tokens ── */
+:root {
+  color-scheme: dark;
+
+  --min-bg: #0c0e14;
+  --min-surface: #161922;
+  --min-card: #1c2030;
+  --min-elevated: #222733;
+  --min-ink: #f3f4f6;
+  --min-muted: #9ca3af;
+  --min-border: #2d3340;
+  --min-pattern: #4b5563;
+  --min-accent: #ff6b35;
+
+  /* Header tokens */
+  --min-header-bg: rgba(12, 14, 20, 0.92);
+  --min-drawer-bg: rgba(22, 25, 34, 0.98);
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--min-bg);
+  color: var(--min-muted);
+  font-family: var(--font-schibsted-grotesk), "Schibsted Grotesk", sans-serif;
+}

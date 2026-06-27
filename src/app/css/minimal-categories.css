@@ -1,0 +1,124 @@
+.minimal-categories {
+  --primary: var(--min-pattern);
+}
+
+.minimal-categories__inner {
+  border-bottom: 1px solid rgb(45 51 64 / 0.8);
+}
+
+.minimal-categories__header {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-bottom: 2.25rem;
+}
+
+@media (min-width: 640px) {
+  .minimal-categories__header {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 2.5rem;
+  }
+}
+
+.minimal-categories__eyebrow {
+  margin-bottom: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--min-muted);
+}
+
+.minimal-categories__title {
+  font-size: 1.875rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  color: var(--min-ink);
+}
+
+@media (min-width: 640px) {
+  .minimal-categories__title {
+    font-size: 2rem;
+  }
+}
+
+.minimal-categories__desc {
+  margin-top: 0.625rem;
+  max-width: 28rem;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--min-muted);
+}
+
+@media (min-width: 640px) {
+  .minimal-categories__desc {
+    font-size: 1rem;
+  }
+}
+
+.minimal-categories-carousel {
+  position: relative;
+  isolation: isolate;
+  border-radius: 1rem;
+  border: 1px solid rgb(45 51 64 / 0.85);
+  background: var(--min-card);
+}
+
+.minimal-categories-carousel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.22;
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      var(--primary) 0,
+      var(--primary) 1px,
+      transparent 0,
+      transparent 50%
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      var(--primary) 0,
+      var(--primary) 1px,
+      transparent 0,
+      transparent 50%
+    );
+  background-size: 5px 5px;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 92%);
+  mask-image: linear-gradient(to bottom, #000 0%, transparent 92%);
+}
+
+.minimal-categories-carousel__viewport,
+.minimal-categories-carousel__controls {
+  position: relative;
+  z-index: 1;
+}
+
+.minimal-categories-carousel__label {
+  font-size: 1.0625rem;
+  color: var(--min-ink);
+}
+
+@media (min-width: 640px) {
+  .minimal-categories-carousel__label {
+    font-size: 1.125rem;
+  }
+}
+
+.minimal-categories-carousel__image {
+  object-fit: contain;
+  padding: 1.25rem;
+  background: var(--min-elevated);
+  mix-blend-mode: lighten;
+}
+
+@media (min-width: 640px) {
+  .minimal-categories-carousel__image {
+    padding: 1.5rem;
+  }
+}
